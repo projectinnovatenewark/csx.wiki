@@ -1,0 +1,1 @@
+Ideas for new stucture and pin-app
